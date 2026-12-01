@@ -1,23 +1,23 @@
 {
   "status": "PROXY_FORWARD_NO_GO",
-  "latest_complete_day": "2026-11-25",
+  "latest_complete_day": "2026-11-30",
   "primary": {
-    "n": 238,
-    "mean": 0.2208998844976531,
-    "sum": 52.574172510441436,
-    "pf": 1.5187561779102163,
-    "win_rate": 0.40336134453781514,
+    "n": 243,
+    "mean": 0.21321531729728183,
+    "sum": 51.81132210323948,
+    "pf": 1.4952027105521055,
+    "win_rate": 0.3991769547325103,
     "max_dd": 11.294349378137225,
-    "losing_streak": 7
+    "losing_streak": 9
   },
   "stress": {
-    "n": 238,
-    "mean": 0.14448089722464155,
-    "sum": 34.38645353946469,
-    "pf": 1.3069513512349573,
-    "win_rate": 0.40336134453781514,
+    "n": 243,
+    "mean": 0.1369105458521069,
+    "sum": 33.26926264206198,
+    "pf": 1.2878734096961324,
+    "win_rate": 0.3991769547325103,
     "max_dd": 13.584433922762964,
-    "losing_streak": 7
+    "losing_streak": 9
   },
   "weekly": {
     "2026-08-15/2026-08-21": {
@@ -147,20 +147,29 @@
       "losing_streak": 6
     },
     "2026-11-21/2026-11-27": {
-      "n": 7,
-      "mean": 1.080961778399282,
-      "sum": 7.566732448794974,
-      "pf": 3.243561935163104,
-      "win_rate": 0.2857142857142857,
-      "max_dd": 3.3726425512050264,
-      "losing_streak": 5
+      "n": 11,
+      "mean": 0.3897124170043247,
+      "sum": 4.2868365870475715,
+      "pf": 1.6443911062131027,
+      "win_rate": 0.18181818181818182,
+      "max_dd": 6.652538412952427,
+      "losing_streak": 9
+    },
+    "2026-11-28/2026-12-04": {
+      "n": 1,
+      "mean": 2.5170454545454546,
+      "sum": 2.5170454545454546,
+      "pf": 1e+99,
+      "win_rate": 1.0,
+      "max_dd": 0.0,
+      "losing_streak": 0
     }
   },
-  "positive_weeks": 12,
-  "remove_best_10pct_mean": -0.08639372447399463,
+  "positive_weeks": 13,
+  "remove_best_10pct_mean": -0.09985391238156985,
   "notes": [
     "Yahoo NQ=F shadow proxy only; not official CME validation.",
     "Frozen external model commit; no post-forward retuning allowed."
   ],
-  "ledger_sha256": "710b905b1da68b051113db41c8572cf6fbbfda82b85a44f7186396b883ee9ea3"
+  "ledger_sha256": "d2ab8889ce72833bb33b6f31adf60ee3328487f3cb563b953e02d3d9735cace2"
 }
