@@ -1,21 +1,21 @@
 {
   "status": "PROXY_FORWARD_NO_GO",
-  "latest_complete_day": "2026-12-22",
+  "latest_complete_day": "2026-12-23",
   "primary": {
-    "n": 294,
-    "mean": 0.163381498142761,
-    "sum": 48.03416045397174,
-    "pf": 1.362133283139427,
-    "win_rate": 0.37755102040816324,
+    "n": 296,
+    "mean": 0.15497880398999075,
+    "sum": 45.87372598103726,
+    "pf": 1.3403028537373203,
+    "win_rate": 0.375,
     "max_dd": 15.768805169525741,
     "losing_streak": 9
   },
   "stress": {
-    "n": 294,
-    "mean": 0.08719611236919822,
-    "sum": 25.635657036544277,
-    "pf": 1.1750792961906626,
-    "win_rate": 0.37755102040816324,
+    "n": 296,
+    "mean": 0.07879805882639411,
+    "sum": 23.324225412612655,
+    "pf": 1.1568178001827765,
+    "win_rate": 0.375,
     "max_dd": 19.59402481226078,
     "losing_streak": 9
   },
@@ -183,20 +183,20 @@
       "losing_streak": 6
     },
     "2026-12-19/2026-12-25": {
-      "n": 5,
-      "mean": 0.48545932828825133,
-      "sum": 2.4272966414412567,
-      "pf": 2.081734872797792,
-      "win_rate": 0.4,
+      "n": 7,
+      "mean": 0.03812316692954054,
+      "sum": 0.2668621685067838,
+      "pf": 1.0605909091761208,
+      "win_rate": 0.2857142857142857,
       "max_dd": 2.243892382948987,
       "losing_streak": 3
     }
   },
   "positive_weeks": 14,
-  "remove_best_10pct_mean": -0.14989864537138933,
+  "remove_best_10pct_mean": -0.15689352199617013,
   "notes": [
     "Yahoo NQ=F shadow proxy only; not official CME validation.",
     "Frozen external model commit; no post-forward retuning allowed."
   ],
-  "ledger_sha256": "cad451b62f6f4dfb41bd4bfe806a2f2f3a4fd44c931dbf65f0d7325d047c64f7"
+  "ledger_sha256": "804e4e491e7df48a49bd912576ec115b9f5cda965b9fac0bb22f377fac1b9a2d"
 }
