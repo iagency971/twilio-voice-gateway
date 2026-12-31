@@ -1,211 +1,25 @@
-{
-  "status": "PROXY_FORWARD_NO_GO",
-  "latest_complete_day": "2026-12-29",
-  "primary": {
-    "n": 315,
-    "mean": 0.16688934336218772,
-    "sum": 52.57014315908913,
-    "pf": 1.3713615313683862,
-    "win_rate": 0.38412698412698415,
-    "max_dd": 12.611537555680918,
-    "losing_streak": 9
-  },
-  "stress": {
-    "n": 315,
-    "mean": 0.09079195629901517,
-    "sum": 28.599466234189777,
-    "pf": 1.1830884037191207,
-    "win_rate": 0.38412698412698415,
-    "max_dd": 17.154193053626503,
-    "losing_streak": 9
-  },
-  "weekly": {
-    "2026-08-15/2026-08-21": {
-      "n": 3,
-      "mean": 0.13586956521739135,
-      "sum": 0.40760869565217406,
-      "pf": 1.3421750663129974,
-      "win_rate": 0.3333333333333333,
-      "max_dd": 1.1912285136501515,
-      "losing_streak": 2
-    },
-    "2026-08-22/2026-08-28": {
-      "n": 19,
-      "mean": 0.36275593637451947,
-      "sum": 6.89236279111587,
-      "pf": 1.882192215587213,
-      "win_rate": 0.47368421052631576,
-      "max_dd": 3.285375998225377,
-      "losing_streak": 3
-    },
-    "2026-08-29/2026-09-04": {
-      "n": 19,
-      "mean": 0.09805212835711195,
-      "sum": 1.862990438785127,
-      "pf": 1.2386492977580597,
-      "win_rate": 0.47368421052631576,
-      "max_dd": 4.304473036827771,
-      "losing_streak": 4
-    },
-    "2026-09-05/2026-09-11": {
-      "n": 5,
-      "mean": 0.40287406711350837,
-      "sum": 2.0143703355675417,
-      "pf": 1.6230493970353483,
-      "win_rate": 0.4,
-      "max_dd": 3.2330828745722355,
-      "losing_streak": 3
-    },
-    "2026-09-12/2026-09-18": {
-      "n": 15,
-      "mean": 0.23354483575800916,
-      "sum": 3.5031725363701374,
-      "pf": 1.738147095532381,
-      "win_rate": 0.4,
-      "max_dd": 4.499472803248152,
-      "losing_streak": 6
-    },
-    "2026-09-19/2026-09-25": {
-      "n": 17,
-      "mean": 0.4769510300346294,
-      "sum": 8.1081675105887,
-      "pf": 2.421103452391015,
-      "win_rate": 0.47058823529411764,
-      "max_dd": 2.521911823713871,
-      "losing_streak": 2
-    },
-    "2026-09-26/2026-10-02": {
-      "n": 31,
-      "mean": -0.32540705190020813,
-      "sum": -10.087618608906451,
-      "pf": 0.4632768648397872,
-      "win_rate": 0.25806451612903225,
-      "max_dd": 11.294349378137222,
-      "losing_streak": 7
-    },
-    "2026-10-03/2026-10-09": {
-      "n": 14,
-      "mean": 0.32092485429809303,
-      "sum": 4.492947960173303,
-      "pf": 1.9907961568672048,
-      "win_rate": 0.5714285714285714,
-      "max_dd": 3.340600416328124,
-      "losing_streak": 4
-    },
-    "2026-10-10/2026-10-16": {
-      "n": 23,
-      "mean": 0.4523128963035444,
-      "sum": 10.403196614981521,
-      "pf": 2.063283112297276,
-      "win_rate": 0.5217391304347826,
-      "max_dd": 3.270526237220202,
-      "losing_streak": 2
-    },
-    "2026-10-17/2026-10-23": {
-      "n": 20,
-      "mean": -0.1635536466604255,
-      "sum": -3.27107293320851,
-      "pf": 0.6776464481930826,
-      "win_rate": 0.3,
-      "max_dd": 4.879201611644436,
-      "losing_streak": 6
-    },
-    "2026-10-24/2026-10-30": {
-      "n": 21,
-      "mean": 0.14574893044397963,
-      "sum": 3.0607275393235724,
-      "pf": 1.3340912886418106,
-      "win_rate": 0.3333333333333333,
-      "max_dd": 4.604704886293151,
-      "losing_streak": 7
-    },
-    "2026-10-31/2026-11-06": {
-      "n": 20,
-      "mean": 0.27972708499126636,
-      "sum": 5.594541699825327,
-      "pf": 1.9402811926591153,
-      "win_rate": 0.4,
-      "max_dd": 3.413538889891266,
-      "losing_streak": 5
-    },
-    "2026-11-07/2026-11-13": {
-      "n": 10,
-      "mean": 1.5154720768403784,
-      "sum": 15.154720768403784,
-      "pf": 13.05070132008964,
-      "win_rate": 0.7,
-      "max_dd": 1.092391304347826,
-      "losing_streak": 1
-    },
-    "2026-11-14/2026-11-20": {
-      "n": 14,
-      "mean": -0.22347680621611676,
-      "sum": -3.1286752870256347,
-      "pf": 0.6014035833864225,
-      "win_rate": 0.21428571428571427,
-      "max_dd": 5.509621789982201,
-      "losing_streak": 6
-    },
-    "2026-11-21/2026-11-27": {
-      "n": 11,
-      "mean": 0.3897124170043247,
-      "sum": 4.2868365870475715,
-      "pf": 1.6443911062131027,
-      "win_rate": 0.18181818181818182,
-      "max_dd": 6.652538412952427,
-      "losing_streak": 9
-    },
-    "2026-11-28/2026-12-04": {
-      "n": 12,
-      "mean": -0.2605717879539497,
-      "sum": -3.126861455447396,
-      "pf": 0.6422392814803701,
-      "win_rate": 0.25,
-      "max_dd": 6.781230853654822,
-      "losing_streak": 7
-    },
-    "2026-12-05/2026-12-11": {
-      "n": 28,
-      "mean": 0.0014671517491724145,
-      "sum": 0.041080248976827605,
-      "pf": 1.003283499747977,
-      "win_rate": 0.32142857142857145,
-      "max_dd": 4.344394509476031,
-      "losing_streak": 4
-    },
-    "2026-12-12/2026-12-18": {
-      "n": 18,
-      "mean": 0.17825672548770533,
-      "sum": 3.2086210587786956,
-      "pf": 1.356228317356573,
-      "win_rate": 0.3333333333333333,
-      "max_dd": 4.6745231029102055,
-      "losing_streak": 6
-    },
-    "2026-12-19/2026-12-25": {
-      "n": 9,
-      "mean": 0.30515738134140835,
-      "sum": 2.7464164320726754,
-      "pf": 1.6235723464537861,
-      "win_rate": 0.4444444444444444,
-      "max_dd": 2.243892382948987,
-      "losing_streak": 3
-    },
-    "2026-12-26/2027-01-01": {
-      "n": 6,
-      "mean": 0.06776837100238264,
-      "sum": 0.40661022601429586,
-      "pf": 1.1790192713376078,
-      "win_rate": 0.5,
-      "max_dd": 1.2140293088694252,
-      "losing_streak": 2
-    }
-  },
-  "positive_weeks": 16,
-  "remove_best_10pct_mean": -0.13975123403689324,
-  "notes": [
-    "Yahoo NQ=F shadow proxy only; not official CME validation.",
-    "Frozen external model commit; no post-forward retuning allowed."
-  ],
-  "ledger_sha256": "b2a8ef77469189b93c49af1173f3cf01e645c2960c4214927b45457e5b752179"
-}
+$NQ=F: possibly delisted; no price data found  (1m 2026-12-03 -> 2026-12-10)
+
+1 Failed download:
+['NQ=F']: possibly delisted; no price data found  (1m 2026-12-03 -> 2026-12-10)
+$NQ=F: possibly delisted; no price data found  (1m 2026-12-10 -> 2026-12-17)
+
+1 Failed download:
+['NQ=F']: possibly delisted; no price data found  (1m 2026-12-10 -> 2026-12-17)
+$NQ=F: possibly delisted; no price data found  (1m 2026-12-17 -> 2026-12-24)
+
+1 Failed download:
+['NQ=F']: possibly delisted; no price data found  (1m 2026-12-17 -> 2026-12-24)
+$NQ=F: possibly delisted; no price data found  (1m 2026-12-24 -> 2026-12-31)
+
+1 Failed download:
+['NQ=F']: possibly delisted; no price data found  (1m 2026-12-24 -> 2026-12-31)
+Traceback (most recent call last):
+  File "/home/runner/work/twilio-voice-gateway/twilio-voice-gateway/mnq-forward-shadow/compat_runner.py", line 93, in <module>
+    mod.main()
+  File "/home/runner/work/twilio-voice-gateway/twilio-voice-gateway/mnq-forward-shadow/run_daily_shadow_v1.py", line 136, in main
+    d=download_recent(); last=latest_complete_rth_date(d)
+      ^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/twilio-voice-gateway/twilio-voice-gateway/mnq-forward-shadow/compat_runner.py", line 43, in download_recent_chunked
+    raise RuntimeError('Yahoo returned no recent NQ=F 1m data across chunked requests')
+RuntimeError: Yahoo returned no recent NQ=F 1m data across chunked requests
