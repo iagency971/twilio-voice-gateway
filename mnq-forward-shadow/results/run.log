@@ -1,19 +1,19 @@
-$NQ=F: possibly delisted; no price data found  (1m 2026-12-03 -> 2026-12-10)
+$NQ=F: possibly delisted; no price data found  (1m 2026-12-04 -> 2026-12-11)
 
 1 Failed download:
-['NQ=F']: possibly delisted; no price data found  (1m 2026-12-03 -> 2026-12-10)
-$NQ=F: possibly delisted; no price data found  (1m 2026-12-10 -> 2026-12-17)
+['NQ=F']: possibly delisted; no price data found  (1m 2026-12-04 -> 2026-12-11)
+$NQ=F: possibly delisted; no price data found  (1m 2026-12-11 -> 2026-12-18)
 
 1 Failed download:
-['NQ=F']: possibly delisted; no price data found  (1m 2026-12-10 -> 2026-12-17)
-$NQ=F: possibly delisted; no price data found  (1m 2026-12-17 -> 2026-12-24)
+['NQ=F']: possibly delisted; no price data found  (1m 2026-12-11 -> 2026-12-18)
+$NQ=F: possibly delisted; no price data found  (1m 2026-12-18 -> 2026-12-25)
 
 1 Failed download:
-['NQ=F']: possibly delisted; no price data found  (1m 2026-12-17 -> 2026-12-24)
-$NQ=F: possibly delisted; no price data found  (1m 2026-12-24 -> 2026-12-31)
+['NQ=F']: possibly delisted; no price data found  (1m 2026-12-18 -> 2026-12-25)
+$NQ=F: possibly delisted; no price data found  (1m 2026-12-25 -> 2027-01-01)
 
 1 Failed download:
-['NQ=F']: possibly delisted; no price data found  (1m 2026-12-24 -> 2026-12-31)
+['NQ=F']: possibly delisted; no price data found  (1m 2026-12-25 -> 2027-01-01)
 Traceback (most recent call last):
   File "/home/runner/work/twilio-voice-gateway/twilio-voice-gateway/mnq-forward-shadow/compat_runner.py", line 93, in <module>
     mod.main()
